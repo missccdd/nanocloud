@@ -53,21 +53,21 @@
 ### 多线程测速
 
 #### NanoCloud多线程测速（北京移动）
-![相关截图](https://raw.githubusercontent.com/modporbme/nanocloud/main/nanocloud/nc-2.png)
+![相关截图](https://raw.githubusercontent.com/missccdd/nanocloud/main/nanocloud/nc-2.png)
 
 #### NanoCloud多线程测速（北京IDC）
-![相关截图](https://raw.githubusercontent.com/modporbme/nanocloud/main/nanocloud/nc-3.png)
+![相关截图](https://raw.githubusercontent.com/missccdd/nanocloud/main/nanocloud/nc-3.png)
 
 #### NanoCloud多线程测速（洛杉矶）
-![相关截图](https://raw.githubusercontent.com/modporbme/nanocloud/main/nanocloud/nc-4.png)
+![相关截图](https://raw.githubusercontent.com/missccdd/nanocloud/main/nanocloud/nc-4.png)
 
 ### 单线程测速
 
 #### NanoCloud单线程测速（北京移动）
-![相关截图](https://raw.githubusercontent.com/modporbme/nanocloud/main/nanocloud/nc-5.png)
+![相关截图](https://raw.githubusercontent.com/missccdd/nanocloud/main/nanocloud/nc-5.png)
 
 ### NanoCloud线路分析
-![相关截图](https://raw.githubusercontent.com/modporbme/nanocloud/main/nanocloud/nc-8.png)
+![相关截图](https://raw.githubusercontent.com/missccdd/nanocloud/main/nanocloud/nc-8.png)
 
 ---
 
@@ -83,10 +83,10 @@
   * **ChatGPT / Claude / Copilot**：主力节点对 OpenAI 等大模型的访问支持表现优异，IP 纯净度高，极少出现 `Access Denied` 或频繁要求输入验证码的情况，非常适合跨境电商和程序员群体。
 
 ### NanoCloud AI解锁情况
-![相关截图](https://raw.githubusercontent.com/modporbme/nanocloud/main/nanocloud/nc-6.png)
+![相关截图](https://raw.githubusercontent.com/missccdd/nanocloud/main/nanocloud/nc-6.png)
 
 ### NanoCloud 流媒体解锁情况
-![相关截图](https://raw.githubusercontent.com/modporbme/nanocloud/main/nanocloud/nc-7.png)
+![相关截图](https://raw.githubusercontent.com/missccdd/nanocloud/main/nanocloud/nc-7.png)
 
 ---
 
@@ -107,7 +107,7 @@ NanoCloud 在同类专线机场中属于定价极具竞争力的一档：
 - **主力大流量套餐**：折合单价极低，满足日常高强度办公、下载及娱乐需求。
 - **官方直达入口**：请务必认准官方唯一指定域名 [官网](https://www.nanocloud.cc)，谨防钓鱼假冒网站。
 
-![相关截图](https://raw.githubusercontent.com/modporbme/nanocloud/main/nanocloud/nc-1.png)
+![相关截图](https://raw.githubusercontent.com/missccdd/nanocloud/main/nanocloud/nc-1.png)
 
 ---
 
